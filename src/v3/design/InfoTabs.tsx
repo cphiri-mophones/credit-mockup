@@ -18,10 +18,10 @@ export const INFO_TABS = [
 const tabOn: CSSProperties = { border: 'none', background: 'none', padding: '15px 11px', fontSize: '12px', fontWeight: '600', color: '#4F46E5', borderBottom: '2px solid #4F46E5', whiteSpace: 'nowrap' };
 const tabOff: CSSProperties = { border: 'none', background: 'none', padding: '15px 11px', fontSize: '12px', color: '#6B7280', whiteSpace: 'nowrap' };
 
-export function InfoTabBar({ tab, setTab }: { tab: string; setTab: (id: string) => void }) {
+export function InfoTabBar({ tab, setTab, resub }: { tab: string; setTab: (id: string) => void; resub: boolean }) {
   return (
     <div role="tablist" style={{ display: 'flex', gap: '3px', background: '#F5F6FA', borderBottom: '1px solid #E5E7EB', padding: '0 13px', overflowX: 'auto' }}>
-      {INFO_TABS.map((t) => (
+      {INFO_TABS.filter((t) => resub || t.id !== 'res').map((t) => (
         <button key={t.id} type="button" role="tab" aria-selected={tab === t.id} style={tab === t.id ? tabOn : tabOff} onClick={() => setTab(t.id)}>
           {t.label}
         </button>

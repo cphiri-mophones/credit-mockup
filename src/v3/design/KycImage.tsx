@@ -1,6 +1,7 @@
 import { useRef, type PointerEvent } from 'react';
 import { DocumentImage } from '../../components/SampleDocs';
 import type { DocId } from '../../data/application';
+import type { Applicant } from './cases';
 
 export interface ImageView {
   z: number;
@@ -11,11 +12,11 @@ export interface ImageView {
 
 const DOC_IDS: Record<string, DocId> = { 'ID front': 'front', 'ID back': 'back', Selfie: 'selfie', 'M-Pesa statement': 'mpesa' };
 
-const holder = { name: 'Felix Okoth Ochieng', idNumber: '34174499', dob: '14.03.1996', phone: '254700288057' };
+const holderOf = (c: Applicant) => ({ name: c.name, idNumber: c.idNumber, dob: '14.03.1996', phone: c.phone });
 
 // Sample document in place of the design's placeholder. Zoom, rotate and drag
 // to move once zoomed in, as in the Moos KYC check modal.
-export function KycImage({ name, view, onPan }: { name: string; view: ImageView; onPan: (x: number, y: number) => void }) {
+export function KycImage({ c, name, view, onPan }: { c: Applicant; name: string; view: ImageView; onPan: (x: number, y: number) => void }) {
   const frame = useRef<HTMLDivElement>(null);
   const drag = useRef<{ px: number; py: number; x: number; y: number } | null>(null);
 
@@ -54,17 +55,17 @@ export function KycImage({ name, view, onPan }: { name: string; view: ImageView;
       style={{ width: '100%', maxHeight: '100%', overflow: 'hidden', borderRadius: '8px', cursor: view.z > 1 ? (drag.current ? 'grabbing' : 'grab') : 'default', touchAction: view.z > 1 ? 'none' : 'auto' }}
     >
       <div style={{ transform: `translate(${view.x}px, ${view.y}px) scale(${view.z}) rotate(${view.r}deg)`, transition: drag.current ? 'none' : 'transform .15s', pointerEvents: 'none' }}>
-        <DocumentImage id={DOC_IDS[name] ?? 'front'} variant="full" holder={holder} />
+        <DocumentImage id={DOC_IDS[name] ?? 'front'} variant="full" holder={holderOf(c)} />
       </div>
     </div>
   );
 }
 
 // ID photos on the activation pop-up and its enlarged view.
-export function ActivationDoc({ name }: { name: string }) {
+export function ActivationDoc({ c, name }: { c: Applicant; name: string }) {
   return (
     <div style={{ width: '100%', alignSelf: 'center' }}>
-      <DocumentImage id={DOC_IDS[name] ?? 'front'} variant="full" holder={holder} />
+      <DocumentImage id={DOC_IDS[name] ?? 'front'} variant="full" holder={holderOf(c)} />
     </div>
   );
 }

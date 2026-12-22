@@ -1,4 +1,6 @@
+import { useMemo } from 'react';
 import { MoosShell } from '../components/MoosShell';
+import { APPLICANTS, FELIX, FELIX_START } from './design/cases';
 import { activationListVals } from './design/activationListVals';
 import { ActivationListView } from './design/ActivationListView';
 import { creditCallVals } from './design/creditCallVals';
@@ -10,27 +12,22 @@ import { DecisionListView } from './design/DecisionListView';
 import { useDC } from './design/useDC';
 import { useV3 } from './state';
 
-// Where a link into the customer page lands, matching the design's four
-// variants of the board: start, screening call open, approved, activate pop-up open.
-const CUSTOMER_START: Record<string, Record<string, unknown>> = {
-  '': {},
-  call: { phase: 2, kycDone: true, callOpen: true },
-  act: { phase: 6, kycDone: true },
-  actpop: { phase: 6, kycDone: true, actOpen: true },
-};
-
-const NONE = {};
-
 export function CustomerPage({ variant }: { variant: string }) {
   const { resetCount } = useV3();
-  const start = CUSTOMER_START[variant] ?? NONE;
-  const v = useDC(customerVals, start, `${variant}:${resetCount}`);
+  // `variant` is an application reference or customer ID from a list row, or
+  // one of the design's own Felix variants (call, act, actpop).
+  const applicant = APPLICANTS[variant] ?? FELIX;
+  const start = APPLICANTS[variant]?.start ?? FELIX_START[variant] ?? FELIX.start;
+  const props = useMemo(() => ({ c: applicant }), [applicant]);
+  const v = useDC(customerVals, start, `${variant}:${resetCount}`, props);
   return (
     <MoosShell>
       <CustomerView v={v} />
     </MoosShell>
   );
 }
+
+const NONE = {};
 
 export function DecisionList() {
   const { resetCount } = useV3();

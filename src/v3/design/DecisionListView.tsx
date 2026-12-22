@@ -415,14 +415,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row2)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#B45309", background: "#FFFBEB", border: "1px solid #FDE68A", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Callback due</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Samson Achieng Odhiambo</span>
                     </a>
                   </td>
@@ -451,55 +451,55 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ fontWeight: "600", color: "#111827" }}>4h 30m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 1d 2h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoStandard 25</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ fontWeight: "700", color: "#111827" }}>You</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ fontWeight: "700", color: "#4F46E5" }}>Screening call</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Call again</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ color: "#B91C1C" }}>Not reached · no answer</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ color: "#B45309", fontWeight: "700" }}>Due now</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Retry at 14:30</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span>Attempt 2 · No answer</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Next retry 14:30</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">
+                    <a className="rl" href="#/customer/APP-20431">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer/call">Shop</a>
+                    <a className="rl" href="#/customer/APP-20431">Shop</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -524,14 +524,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row3)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#3730A3", background: "#EEF2FF", border: "1px solid #C7D2FE", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Start scoring</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Cosmas Kiprotich Rono</span>
                     </a>
                   </td>
@@ -560,18 +560,18 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ fontWeight: "600", color: "#111827" }}>1h 15m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 3d 1h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoSaver</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span>Joseph M.</span>
                       <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: "6px", verticalAlign: "-1px" }}>
                         <rect x="5" y="11" width="14" height="10" rx="2" />
@@ -580,39 +580,39 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ fontWeight: "700", color: "#D97706" }}>Resubmission</span>
                       <div style={{ fontSize: "11px", color: "#15803D", marginTop: "3px", fontWeight: "600" }}>Corrected evidence committed</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Review resubmission</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ color: "#111827" }}>in 45m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>15:17</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20390">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Online</a>
+                    <a className="rl" href="#/customer/APP-20390">Online</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -746,14 +746,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row5)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#3730A3", background: "#EEF2FF", border: "1px solid #C7D2FE", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Start scoring</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Diana Muthoni Karanja</span>
                     </a>
                   </td>
@@ -782,55 +782,55 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ fontWeight: "600", color: "#111827" }}>40m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 1d 1h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoStandard 25</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ fontWeight: "700", color: "#111827" }}>You</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ fontWeight: "700", color: "#4F46E5" }}>Final decision</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Make final decision</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ color: "#111827" }}>in 3h 30m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>18:02</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span>Attempt 1 · Reached</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Call completed</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20470">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #C4B5FD", color: "#6D28D9", background: "#FFFFFF" }}>CASH</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Shop</a>
+                    <a className="rl" href="#/customer/APP-20470">Shop</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -963,14 +963,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row7)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#3730A3", background: "#EEF2FF", border: "1px solid #C7D2FE", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Start scoring</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Brian Otieno Wekesa</span>
                     </a>
                   </td>
@@ -999,54 +999,54 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ fontWeight: "600", color: "#111827" }}>5h 40m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 6h 02m</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoStandard 25</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ fontWeight: "700", color: "#111827" }}>You</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ fontWeight: "700", color: "#4F46E5" }}>KYC & scoring</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Complete scoring</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ color: "#111827" }}>in 2h 30m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>17:02</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20444">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Agent</a>
+                    <a className="rl" href="#/customer/APP-20444">Agent</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -1071,14 +1071,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row8)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#3730A3", background: "#EEF2FF", border: "1px solid #C7D2FE", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Start scoring</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Mercy Chebet Langat</span>
                     </a>
                   </td>
@@ -1107,18 +1107,18 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ fontWeight: "600", color: "#111827" }}>2h 00m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 2h 40m</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoLite</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span>Teresia W.</span>
                       <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: "6px", verticalAlign: "-1px" }}>
                         <rect x="5" y="11" width="14" height="10" rx="2" />
@@ -1127,38 +1127,38 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ fontWeight: "700", color: "#4F46E5" }}>KYC & scoring</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Complete scoring</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ color: "#111827" }}>in 3h</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>17:32</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20461">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #C4B5FD", color: "#6D28D9", background: "#FFFFFF" }}>CASH</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Online</a>
+                    <a className="rl" href="#/customer/APP-20461">Online</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -1183,14 +1183,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row9)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#6B7280", background: "#F9FAFB", border: "1px solid #E5E7EB", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Waiting</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Kevin Ouma Otieno</span>
                     </a>
                   </td>
@@ -1219,55 +1219,55 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ fontWeight: "600", color: "#111827" }}>6h 20m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 1d 8h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoStandard 35</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ fontWeight: "700", color: "#111827" }}>You</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ fontWeight: "700", color: "#4F46E5" }}>Screening call</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Call again</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ color: "#B91C1C" }}>Not reached · phone off</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ color: "#6B7280" }}>Sat 09:00</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Next retry window</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span>Attempt 3 · Phone off</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Next retry Sat 09:00</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20412">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Shop</a>
+                    <a className="rl" href="#/customer/APP-20412">Shop</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -1292,14 +1292,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row10)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#6B7280", background: "#F9FAFB", border: "1px solid #E5E7EB", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Waiting</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Sylvia Kerubo Nyaboke</span>
                     </a>
                   </td>
@@ -1328,18 +1328,18 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ fontWeight: "600", color: "#111827" }}>1d 2h</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 4d 3h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoSaver</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span>Joseph M.</span>
                       <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: "6px", verticalAlign: "-1px" }}>
                         <rect x="5" y="11" width="14" height="10" rx="2" />
@@ -1348,39 +1348,39 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ fontWeight: "700", color: "#D97706" }}>Resubmission</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Awaiting corrected evidence</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Wait for corrected evidence</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ color: "#B91C1C" }}>ID back unclear · sent to seller</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ color: "#6B7280" }}>Seller by 17:00</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Not actionable yet</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20398">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #93C5FD", color: "#1D4ED8", background: "#FFFFFF" }}>SECOND LOAN</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Agent</a>
+                    <a className="rl" href="#/customer/APP-20398">Agent</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -1405,14 +1405,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row11)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#6D28D9", background: "#F5F3FF", border: "1px solid #DDD6FE", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Exception</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Peter Njenga Mwangi</span>
                     </a>
                   </td>
@@ -1441,55 +1441,55 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ fontWeight: "600", color: "#111827" }}>2h 01m</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 2d 7h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoStandard 25</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ fontWeight: "700", color: "#111827" }}>You</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ fontWeight: "700", color: "#4F46E5" }}>Final decision</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ fontWeight: "600", color: "#111827" }}>Recover or escalate</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ color: "#B91C1C" }}>M-PESA statement fetch failed</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ color: "#B91C1C", fontWeight: "700" }}>Overdue 2h</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Since 12:31</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span>Attempt 1 · Reached</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Call completed</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20385">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Shop</a>
+                    <a className="rl" href="#/customer/APP-20385">Shop</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -1514,14 +1514,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row12)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#374151", background: "#F3F4F6", border: "1px solid #D1D5DB", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Closed</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>Lucy Akinyi Otieno</span>
                     </a>
                   </td>
@@ -1550,55 +1550,55 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 3d 2h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoStandard 25</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ fontWeight: "700", color: "#111827" }}>You</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ fontWeight: "700", color: "#15803D" }}>Approved</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ fontWeight: "600", color: "#111827" }}>View outcome</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ color: "#6B7280" }}>Closed</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Activated Thu 10 Dec</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span>Attempt 1 · Reached</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Call completed</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20350">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Agent</a>
+                    <a className="rl" href="#/customer/APP-20350">Agent</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -1623,14 +1623,14 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </tr>
                 <tr style={css(v.row13)}>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                         <span style={{ fontSize: "11px", fontWeight: "700", color: "#374151", background: "#F3F4F6", border: "1px solid #D1D5DB", borderRadius: "6px", padding: "3px 7px", cursor: "pointer" }}>Closed</span>
                       </span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ fontWeight: "700", color: "#111827", textDecoration: "underline", textDecorationColor: "#C7D2FE", textUnderlineOffset: "3px" }}>John Mwangi Kariuki</span>
                     </a>
                   </td>
@@ -1659,18 +1659,18 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </span>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Case age 2d 1h</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ fontWeight: "600", color: "#111827" }}>MoStandard 35</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span>Joseph M.</span>
                       <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: "6px", verticalAlign: "-1px" }}>
                         <rect x="5" y="11" width="14" height="10" rx="2" />
@@ -1679,39 +1679,39 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ fontWeight: "700", color: "#6B7280" }}>Declined</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ fontWeight: "600", color: "#111827" }}>View outcome</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ color: "#9CA3AF" }}>–</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ color: "#6B7280" }}>Closed</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Rejected Thu 10 Dec</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span>Attempt 2 · Reached</span>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Call completed</div>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">
+                    <a className="rl" href="#/customer/APP-20366">
                       <span style={{ display: "inline-block", fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #C4B5FD", color: "#6D28D9", background: "#FFFFFF" }}>CASH</span>
                     </a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                    <a className="rl" href="#/customer">Shop</a>
+                    <a className="rl" href="#/customer/APP-20366">Shop</a>
                   </td>
                   <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                     <span className="cp">
@@ -1763,7 +1763,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                   <div style={{ display: "flex", justifyContent: "flex-end", gap: "10px" }}>
                     <button onClick={v.closeClaim} style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer" }}>Cancel</button>
-                    <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Claim and start</a>
+                    <a href="#/customer/APP-20455" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Claim and start</a>
                   </div>
                 </section>
               </div>
@@ -1795,7 +1795,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                   <div style={{ display: "flex", justifyContent: "flex-end", gap: "10px" }}>
                     <button onClick={v.closeClaim} style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer" }}>Cancel</button>
-                    <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Claim and start</a>
+                    <a href="#/customer/APP-20402" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Claim and start</a>
                   </div>
                 </section>
               </div>
@@ -1829,7 +1829,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                   <div style={{ display: "flex", justifyContent: "flex-end", gap: "10px" }}>
                     <button onClick={v.closeTake} style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer" }}>Cancel</button>
-                    <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Take over and open</a>
+                    <a href="#/customer/APP-20418" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Take over and open</a>
                   </div>
                 </section>
               </div>
@@ -1863,7 +1863,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                   <div style={{ display: "flex", justifyContent: "flex-end", gap: "10px" }}>
                     <button onClick={v.closeTake} style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer" }}>Cancel</button>
-                    <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Take over and open</a>
+                    <a href="#/customer/APP-20377" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Take over and open</a>
                   </div>
                 </section>
               </div>
@@ -2049,7 +2049,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
-                  <a href="#/customer/call" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Start the callback</a>
+                  <a href="#/customer/APP-20431" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Start the callback</a>
                 </div>
               </aside>
             </>
@@ -2111,7 +2111,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
                   <span style={{ fontSize: "13px", color: "#6B7280" }}>Assigned to Joseph M.</span>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
+                  <a href="#/customer/APP-20390" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
                 </div>
               </aside>
             </>
@@ -2233,7 +2233,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
+                  <a href="#/customer/APP-20470" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
                 </div>
               </aside>
             </>
@@ -2355,7 +2355,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
+                  <a href="#/customer/APP-20444" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
                 </div>
               </aside>
             </>
@@ -2417,7 +2417,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
                   <span style={{ fontSize: "13px", color: "#6B7280" }}>Assigned to Teresia W.</span>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
+                  <a href="#/customer/APP-20461" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
                 </div>
               </aside>
             </>
@@ -2478,7 +2478,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
+                  <a href="#/customer/APP-20412" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
                 </div>
               </aside>
             </>
@@ -2540,7 +2540,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
                   <span style={{ fontSize: "13px", color: "#6B7280" }}>Assigned to Joseph M.</span>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
+                  <a href="#/customer/APP-20398" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
                 </div>
               </aside>
             </>
@@ -2601,7 +2601,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
+                  <a href="#/customer/APP-20385" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
                 </div>
               </aside>
             </>
@@ -2662,7 +2662,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                   </div>
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
+                  <a href="#/customer/APP-20350" style={{ height: "42px", padding: "0 20px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "14px", fontWeight: "700", color: "#FFFFFF", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open application</a>
                 </div>
               </aside>
             </>
@@ -2724,7 +2724,7 @@ export function DecisionListView({ v }: { v: Record<string, any> }) {
                 </div>
                 <div style={{ marginTop: "auto", display: "flex", justifyContent: "flex-end", alignItems: "center", gap: "10px" }}>
                   <span style={{ fontSize: "13px", color: "#6B7280" }}>Assigned to Joseph M.</span>
-                  <a href="#/customer" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
+                  <a href="#/customer/APP-20366" style={{ height: "42px", padding: "0 20px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "14px", fontWeight: "600", color: "#374151", cursor: "pointer", display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Open customer</a>
                 </div>
               </aside>
             </>

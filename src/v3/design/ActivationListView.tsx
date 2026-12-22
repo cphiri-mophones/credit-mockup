@@ -246,20 +246,20 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Needs activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">8h 32m</a>
+                        <a className="rl" href="#/customer/39274461">8h 32m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Ready for activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ fontWeight: "600" }}>Alex Omondi Ouma</span>
                         </a>
                       </td>
@@ -276,12 +276,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">MOSAVER 6M</a>
+                        <a className="rl" href="#/customer/39274461">MOSAVER 6M</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -296,19 +296,19 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">833_Syrine</a>
+                        <a className="rl" href="#/customer/39274461">833_Syrine</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">Shop</a>
+                        <a className="rl" href="#/customer/39274461">Shop</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/39274461">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/39274461">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -316,22 +316,22 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#92400E", background: "#FEF3C7" }}>PENDING</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ color: "#6B7280" }}>No</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ color: "#9CA3AF" }}>Unassigned</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -340,18 +340,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">8h 27m</a>
+                        <a className="rl" href="#/customer/22456213">8h 27m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/22456213">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ fontWeight: "600" }}>Sylvia Kerubo Nyaboke</span>
                         </a>
                       </td>
@@ -368,12 +368,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD35</a>
+                        <a className="rl" href="#/customer/22456213">MOSTANDARD35</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -388,38 +388,38 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">519_John</a>
+                        <a className="rl" href="#/customer/22456213">519_John</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Referral</a>
+                        <a className="rl" href="#/customer/22456213">Referral</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#4B5563", background: "#F3F4F6" }}>REACHED, NOT READY FOR CALL NOW</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/22456213">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             Joseph M.
@@ -427,7 +427,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -436,18 +436,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">5h 30m</a>
+                        <a className="rl" href="#/customer/37841570">5h 30m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/37841570">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ fontWeight: "600" }}>Samson Achieng Odhiambo</span>
                         </a>
                       </td>
@@ -464,12 +464,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/37841570">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -484,21 +484,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">519_John</a>
+                        <a className="rl" href="#/customer/37841570">519_John</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Referral</a>
+                        <a className="rl" href="#/customer/37841570">Referral</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>OK REACHED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/37841570">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -506,17 +506,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ color: "#6B7280" }}>No</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>Y</span>
                             You
@@ -524,7 +524,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -533,20 +533,20 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Needs activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">5h 20m</a>
+                        <a className="rl" href="#/customer/39648195">5h 20m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Ready for activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ fontWeight: "600" }}>Wilson Njoroge Kamau</span>
                         </a>
                       </td>
@@ -563,12 +563,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">MOSTANDARD35</a>
+                        <a className="rl" href="#/customer/39648195">MOSTANDARD35</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -583,21 +583,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">225_Terry</a>
+                        <a className="rl" href="#/customer/39648195">225_Terry</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">Agent</a>
+                        <a className="rl" href="#/customer/39648195">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#4B5563", background: "#F3F4F6" }}>REACHED, NOT READY FOR CALL NOW</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/39648195">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -606,17 +606,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             Joseph M.
@@ -624,7 +624,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -633,18 +633,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">4h 39m</a>
+                        <a className="rl" href="#/customer/31525131">4h 39m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Ready for delivery</a>
+                        <a className="rl" href="#/customer/31525131">Ready for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ fontWeight: "600" }}>Diana Muthoni Karanja</span>
                         </a>
                       </td>
@@ -661,12 +661,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #D8B4FE", color: "#7E22CE", background: "#FFFFFF" }}>CASH</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/31525131">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -681,21 +681,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">412_Mary</a>
+                        <a className="rl" href="#/customer/31525131">412_Mary</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Agent</a>
+                        <a className="rl" href="#/customer/31525131">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>OK REACHED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/31525131">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -704,17 +704,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>Y</span>
                             You
@@ -722,7 +722,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -731,18 +731,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">3h 32m</a>
+                        <a className="rl" href="#/customer/21999883">3h 32m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Ready for delivery</a>
+                        <a className="rl" href="#/customer/21999883">Ready for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ fontWeight: "600" }}>Weldon Mutua Kilonzo</span>
                         </a>
                       </td>
@@ -759,12 +759,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #D8B4FE", color: "#7E22CE", background: "#FFFFFF" }}>CASH</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/21999883">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -779,41 +779,41 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">412_Mary</a>
+                        <a className="rl" href="#/customer/21999883">412_Mary</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Agent</a>
+                        <a className="rl" href="#/customer/21999883">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/21999883">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/21999883">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#92400E", background: "#FEF3C7" }}>PENDING</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ color: "#9CA3AF" }}>Unassigned</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -822,18 +822,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">3h 24m</a>
+                        <a className="rl" href="#/customer/39515263">3h 24m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/39515263">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ fontWeight: "600" }}>Cosmas Kiprotich Rono</span>
                         </a>
                       </td>
@@ -850,12 +850,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #93C5FD", color: "#1D4ED8", background: "#FFFFFF" }}>SECOND LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD35</a>
+                        <a className="rl" href="#/customer/39515263">MOSTANDARD35</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -870,21 +870,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">657_Peter</a>
+                        <a className="rl" href="#/customer/39515263">657_Peter</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Online</a>
+                        <a className="rl" href="#/customer/39515263">Online</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#4B5563", background: "#F3F4F6" }}>REACHED, NOT READY FOR CALL NOW</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/39515263">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -892,17 +892,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ color: "#6B7280" }}>No</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             Joseph M.
@@ -910,7 +910,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -919,18 +919,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">3h 6m</a>
+                        <a className="rl" href="#/customer/28335812">3h 6m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/28335812">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ fontWeight: "600" }}>Mercy Chebet Langat</span>
                         </a>
                       </td>
@@ -947,12 +947,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #93C5FD", color: "#1D4ED8", background: "#FFFFFF" }}>SECOND LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/28335812">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -967,38 +967,38 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">657_Peter</a>
+                        <a className="rl" href="#/customer/28335812">657_Peter</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Online</a>
+                        <a className="rl" href="#/customer/28335812">Online</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#B91C1C", background: "#FEE2E2" }}>NOT READY TO PICK PRODUCT</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/28335812">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
                             Teresia W.
@@ -1006,7 +1006,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1015,18 +1015,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">2h 7m</a>
+                        <a className="rl" href="#/customer/30350932">2h 7m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Ready for delivery</a>
+                        <a className="rl" href="#/customer/30350932">Ready for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ fontWeight: "600" }}>Brian Otieno Wekesa</span>
                         </a>
                       </td>
@@ -1043,12 +1043,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/30350932">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1063,38 +1063,38 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">225_Terry</a>
+                        <a className="rl" href="#/customer/30350932">225_Terry</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Agent</a>
+                        <a className="rl" href="#/customer/30350932">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>OK REACHED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/30350932">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>Y</span>
                             You
@@ -1102,7 +1102,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1111,20 +1111,20 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Needs activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">1h 37m</a>
+                        <a className="rl" href="#/customer/23269227">1h 37m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Ready for activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ fontWeight: "600" }}>Grace Wanjiru Mwangi</span>
                         </a>
                       </td>
@@ -1141,12 +1141,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">MOSAVER 6M</a>
+                        <a className="rl" href="#/customer/23269227">MOSAVER 6M</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1161,21 +1161,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">833_Syrine</a>
+                        <a className="rl" href="#/customer/23269227">833_Syrine</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">Shop</a>
+                        <a className="rl" href="#/customer/23269227">Shop</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#B91C1C", background: "#FEE2E2" }}>NOT READY TO PICK PRODUCT</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/23269227">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -1184,17 +1184,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
                             Teresia W.
@@ -1202,7 +1202,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1349,18 +1349,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">8h 27m</a>
+                        <a className="rl" href="#/customer/22456213">8h 27m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/22456213">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ fontWeight: "600" }}>Sylvia Kerubo Nyaboke</span>
                         </a>
                       </td>
@@ -1377,12 +1377,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD35</a>
+                        <a className="rl" href="#/customer/22456213">MOSTANDARD35</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1397,38 +1397,38 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">519_John</a>
+                        <a className="rl" href="#/customer/22456213">519_John</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Referral</a>
+                        <a className="rl" href="#/customer/22456213">Referral</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#4B5563", background: "#F3F4F6" }}>REACHED, NOT READY FOR CALL NOW</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/22456213">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             Joseph M.
@@ -1436,7 +1436,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/22456213">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1445,18 +1445,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">5h 30m</a>
+                        <a className="rl" href="#/customer/37841570">5h 30m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/37841570">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ fontWeight: "600" }}>Samson Achieng Odhiambo</span>
                         </a>
                       </td>
@@ -1473,12 +1473,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/37841570">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1493,21 +1493,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">519_John</a>
+                        <a className="rl" href="#/customer/37841570">519_John</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Referral</a>
+                        <a className="rl" href="#/customer/37841570">Referral</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>OK REACHED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/37841570">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -1515,17 +1515,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ color: "#6B7280" }}>No</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>Y</span>
                             You
@@ -1533,7 +1533,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/37841570">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1542,18 +1542,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">4h 39m</a>
+                        <a className="rl" href="#/customer/31525131">4h 39m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Ready for delivery</a>
+                        <a className="rl" href="#/customer/31525131">Ready for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ fontWeight: "600" }}>Diana Muthoni Karanja</span>
                         </a>
                       </td>
@@ -1570,12 +1570,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #D8B4FE", color: "#7E22CE", background: "#FFFFFF" }}>CASH</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/31525131">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1590,21 +1590,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">412_Mary</a>
+                        <a className="rl" href="#/customer/31525131">412_Mary</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Agent</a>
+                        <a className="rl" href="#/customer/31525131">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>OK REACHED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/31525131">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -1613,17 +1613,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>Y</span>
                             You
@@ -1631,7 +1631,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/31525131">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1640,18 +1640,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">3h 32m</a>
+                        <a className="rl" href="#/customer/21999883">3h 32m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Ready for delivery</a>
+                        <a className="rl" href="#/customer/21999883">Ready for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ fontWeight: "600" }}>Weldon Mutua Kilonzo</span>
                         </a>
                       </td>
@@ -1668,12 +1668,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #D8B4FE", color: "#7E22CE", background: "#FFFFFF" }}>CASH</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/21999883">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1688,41 +1688,41 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">412_Mary</a>
+                        <a className="rl" href="#/customer/21999883">412_Mary</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Agent</a>
+                        <a className="rl" href="#/customer/21999883">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/21999883">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/21999883">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#92400E", background: "#FEF3C7" }}>PENDING</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <span style={{ color: "#9CA3AF" }}>Unassigned</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/21999883">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1731,18 +1731,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">3h 24m</a>
+                        <a className="rl" href="#/customer/39515263">3h 24m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/39515263">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ fontWeight: "600" }}>Cosmas Kiprotich Rono</span>
                         </a>
                       </td>
@@ -1759,12 +1759,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #93C5FD", color: "#1D4ED8", background: "#FFFFFF" }}>SECOND LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD35</a>
+                        <a className="rl" href="#/customer/39515263">MOSTANDARD35</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1779,21 +1779,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">657_Peter</a>
+                        <a className="rl" href="#/customer/39515263">657_Peter</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Online</a>
+                        <a className="rl" href="#/customer/39515263">Online</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#4B5563", background: "#F3F4F6" }}>REACHED, NOT READY FOR CALL NOW</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/39515263">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -1801,17 +1801,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ color: "#6B7280" }}>No</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             Joseph M.
@@ -1819,7 +1819,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/39515263">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1828,18 +1828,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">3h 6m</a>
+                        <a className="rl" href="#/customer/28335812">3h 6m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">With rider for delivery</a>
+                        <a className="rl" href="#/customer/28335812">With rider for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ fontWeight: "600" }}>Mercy Chebet Langat</span>
                         </a>
                       </td>
@@ -1856,12 +1856,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #93C5FD", color: "#1D4ED8", background: "#FFFFFF" }}>SECOND LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/28335812">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1876,38 +1876,38 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">657_Peter</a>
+                        <a className="rl" href="#/customer/28335812">657_Peter</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Online</a>
+                        <a className="rl" href="#/customer/28335812">Online</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#B91C1C", background: "#FEE2E2" }}>NOT READY TO PICK PRODUCT</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/28335812">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
                             Teresia W.
@@ -1915,7 +1915,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/28335812">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -1924,18 +1924,18 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ fontWeight: "700", color: "#4F46E5" }}>Out for delivery</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">2h 7m</a>
+                        <a className="rl" href="#/customer/30350932">2h 7m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Ready for delivery</a>
+                        <a className="rl" href="#/customer/30350932">Ready for delivery</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ fontWeight: "600" }}>Brian Otieno Wekesa</span>
                         </a>
                       </td>
@@ -1952,12 +1952,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">MOSTANDARD25</a>
+                        <a className="rl" href="#/customer/30350932">MOSTANDARD25</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -1972,38 +1972,38 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">225_Terry</a>
+                        <a className="rl" href="#/customer/30350932">225_Terry</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">Agent</a>
+                        <a className="rl" href="#/customer/30350932">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>OK REACHED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">–</a>
+                        <a className="rl" href="#/customer/30350932">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                           </span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>Y</span>
                             You
@@ -2011,7 +2011,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/act">
+                        <a className="rl" href="#/customer/30350932">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -2060,20 +2060,20 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                   <tbody>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Needs activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">8h 32m</a>
+                        <a className="rl" href="#/customer/39274461">8h 32m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Ready for activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ fontWeight: "600" }}>Alex Omondi Ouma</span>
                         </a>
                       </td>
@@ -2090,12 +2090,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">MOSAVER 6M</a>
+                        <a className="rl" href="#/customer/39274461">MOSAVER 6M</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -2110,19 +2110,19 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">833_Syrine</a>
+                        <a className="rl" href="#/customer/39274461">833_Syrine</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">Shop</a>
+                        <a className="rl" href="#/customer/39274461">Shop</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/39274461">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/39274461">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -2130,22 +2130,22 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#92400E", background: "#FEF3C7" }}>PENDING</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ color: "#6B7280" }}>No</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <span style={{ color: "#9CA3AF" }}>Unassigned</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39274461">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -2154,20 +2154,20 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Needs activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">5h 20m</a>
+                        <a className="rl" href="#/customer/39648195">5h 20m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Ready for activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ fontWeight: "600" }}>Wilson Njoroge Kamau</span>
                         </a>
                       </td>
@@ -2184,12 +2184,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">MOSTANDARD35</a>
+                        <a className="rl" href="#/customer/39648195">MOSTANDARD35</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -2204,21 +2204,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">225_Terry</a>
+                        <a className="rl" href="#/customer/39648195">225_Terry</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">Agent</a>
+                        <a className="rl" href="#/customer/39648195">Agent</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#4B5563", background: "#F3F4F6" }}>REACHED, NOT READY FOR CALL NOW</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/39648195">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -2227,17 +2227,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             Joseph M.
@@ -2245,7 +2245,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/39648195">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>
@@ -2254,20 +2254,20 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                     </tr>
                     <tr style={{  }}>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Needs activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">1h 37m</a>
+                        <a className="rl" href="#/customer/23269227">1h 37m</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ fontWeight: "700", color: "#D97706" }}>Ready for activation</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ fontWeight: "600" }}>Grace Wanjiru Mwangi</span>
                         </a>
                       </td>
@@ -2284,12 +2284,12 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">MOSAVER 6M</a>
+                        <a className="rl" href="#/customer/23269227">MOSAVER 6M</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
                         <span className="cp">
@@ -2304,21 +2304,21 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </span>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">833_Syrine</a>
+                        <a className="rl" href="#/customer/23269227">833_Syrine</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">Shop</a>
+                        <a className="rl" href="#/customer/23269227">Shop</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#B91C1C", background: "#FEE2E2" }}>NOT READY TO PICK PRODUCT</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">–</a>
+                        <a className="rl" href="#/customer/23269227">–</a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-flex" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "0px", background: "#6366F1", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>JM</span>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", border: "2px solid #FFFFFF", marginLeft: "-6px", background: "#0EA5E9", color: "#FFFFFF", fontSize: "9px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
@@ -2327,17 +2327,17 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-block", whiteSpace: "nowrap", fontSize: "11px", fontWeight: "700", letterSpacing: ".02em", borderRadius: "6px", padding: "4px 8px", lineHeight: "1.3", color: "#15803D", background: "#DCFCE7" }}>APPROVED</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ color: "#15803D", fontWeight: "600" }}>Yes</span>
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                             <span style={{ width: "22px", height: "22px", borderRadius: "11px", background: "#E0E7FF", color: "#3730A3", fontSize: "10px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>TW</span>
                             Teresia W.
@@ -2345,7 +2345,7 @@ export function ActivationListView({ v }: { v: Record<string, any> }) {
                         </a>
                       </td>
                       <td style={{ padding: "10px 12px", borderBottom: "1px solid #F3F4F6", verticalAlign: "middle", whiteSpace: "nowrap", textAlign: "right" }}>
-                        <a className="rl" href="#/customer/actpop">
+                        <a className="rl" href="#/customer/23269227">
                           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" strokeLinecap="round">
                             <path d="M9 6l6 6-6 6" />
                           </svg>

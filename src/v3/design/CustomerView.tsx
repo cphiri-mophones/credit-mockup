@@ -19,9 +19,9 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
             </a>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "20px" }}>
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", minWidth: "0" }}>
-                <h1 style={{ margin: "0", fontSize: "24px", fontWeight: "700", color: "#111827" }}>Felix Okoth Ochieng</h1>
+                <h1 style={{ margin: "0", fontSize: "24px", fontWeight: "700", color: "#111827" }}>{v.c.name}</h1>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
-                  <span style={{ fontSize: "12px", fontWeight: "600", color: "#166534", background: "#F0FDF4", borderRadius: "999px", padding: "4px 12px" }}>Resubmission</span>
+                  {v.c.resub && <span style={{ fontSize: "12px", fontWeight: "600", color: "#166534", background: "#F0FDF4", borderRadius: "999px", padding: "4px 12px" }}>Resubmission</span>}
                   <span style={{ fontSize: "12px", fontWeight: "600", color: "#3730A3", background: "#EEF2FF", borderRadius: "999px", padding: "4px 12px" }}>1P</span>
                   <span style={{ fontSize: "12px", fontWeight: "600", color: "#374151", background: "#F3F4F6", borderRadius: "999px", padding: "4px 12px" }}>{v.hdrMode}</span>
                 </div>
@@ -29,12 +29,12 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
               <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
                 <button style={{ height: "39px", padding: "0 16px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "12px", fontWeight: "600", color: "#374151" }}>Transfer application</button>
                 <button style={{ height: "39px", padding: "0 16px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "12px", fontWeight: "600", color: "#374151" }}>Apply exemption</button>
-                <button onClick={v.openNotes} aria-label="Notes, 6 notes" style={{ height: "39px", padding: "0 14px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "12px", fontWeight: "600", color: "#374151", display: "flex", alignItems: "center", gap: "7px", cursor: "pointer" }}>
+                <button onClick={v.openNotes} aria-label={`Notes, ${v.c.notes} notes`} style={{ height: "39px", padding: "0 14px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", fontSize: "12px", fontWeight: "600", color: "#374151", display: "flex", alignItems: "center", gap: "7px", cursor: "pointer" }}>
                   <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M4 4h16v12H8l-4 4z" />
                   </svg>
                   Notes
-                  <span style={{ minWidth: "18px", height: "18px", borderRadius: "9px", background: "#4F46E5", color: "#FFFFFF", fontSize: "11px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center", padding: "0 5px" }}>6</span>
+                  <span style={{ minWidth: "18px", height: "18px", borderRadius: "9px", background: "#4F46E5", color: "#FFFFFF", fontSize: "11px", fontWeight: "700", display: "inline-flex", alignItems: "center", justifyContent: "center", padding: "0 5px" }}>{v.c.notes}</span>
                 </button>
               </div>
             </div>
@@ -44,11 +44,11 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                 <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", columnGap: "24px", rowGap: "14px" }}>
                   <div style={{ display: "flex", flexDirection: "column", gap: "2px", minWidth: "0" }}>
                     <dt style={{ fontSize: "12px", color: "#6B7280" }}>Email</dt>
-                    <dd style={{ margin: "0", fontSize: "13px", fontWeight: "700", color: "#111827", overflowWrap: "anywhere" }}>felixokoth848@gmail.com</dd>
+                    <dd style={{ margin: "0", fontSize: "13px", fontWeight: "700", color: "#111827", overflowWrap: "anywhere" }}>{v.c.email}</dd>
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", gap: "2px", minWidth: "0" }}>
                     <dt style={{ fontSize: "12px", color: "#6B7280" }}>ID number</dt>
-                    <dd style={{ margin: "0", fontSize: "13px", fontWeight: "700", color: "#111827", overflowWrap: "anywhere" }}>34174499</dd>
+                    <dd style={{ margin: "0", fontSize: "13px", fontWeight: "700", color: "#111827", overflowWrap: "anywhere" }}>{v.c.idNumber}</dd>
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", gap: "2px", minWidth: "0" }}>
                     <dt style={{ fontSize: "12px", color: "#6B7280" }}>ID type</dt>
@@ -56,7 +56,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", gap: "2px", minWidth: "0" }}>
                     <dt style={{ fontSize: "12px", color: "#6B7280" }}>M-Pesa</dt>
-                    <dd style={{ margin: "0", fontSize: "13px", fontWeight: "700", color: "#111827", overflowWrap: "anywhere" }}>254700288057</dd>
+                    <dd style={{ margin: "0", fontSize: "13px", fontWeight: "700", color: "#111827", overflowWrap: "anywhere" }}>{v.c.phone}</dd>
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", gap: "2px", minWidth: "0" }}>
                     <dt style={{ fontSize: "12px", color: "#6B7280" }}>M-Pesa on WhatsApp</dt>
@@ -415,7 +415,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                 </div>
               </>
             )}
-            <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "12px" }}>
+            {v.c.resub && <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "12px" }}>
               <span style={{ color: "#4B5563" }}>Pending KYC tags</span>
               <div style={{ display: "flex", gap: "7px", flexWrap: "wrap" }}>
                 <span style={{ fontSize: "11px", fontWeight: "600", color: "#92400E", background: "#FFFBEB", border: "1px solid #FDE68A", borderRadius: "5px", padding: "3px 8px" }}>Customer face in selfie image unclear</span>
@@ -426,7 +426,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                 {' '}
                 <span style={{ fontSize: "11px", fontWeight: "600", color: "#92400E", background: "#FFFBEB", border: "1px solid #FDE68A", borderRadius: "5px", padding: "3px 8px" }}>returned to caller view</span>
               </div>
-            </div>
+            </div>}
           </section>
           {v.showCall && (
             <>
@@ -434,8 +434,8 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                 <section role="dialog" aria-modal="true" aria-labelledby="call-title" className="script" style={{ width: "100%", maxWidth: "1480px", height: "calc(100vh - clamp(24px, calc(100vh - 780px), 148px) - 24px)", maxHeight: "calc(100vh - clamp(24px, calc(100vh - 780px), 148px) - 24px)", background: "#FFFFFF", borderRadius: "14px", boxShadow: "0 24px 48px rgba(17,24,39,.25)", display: "flex", flexDirection: "column", overflow: "hidden" }}>
                   <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", padding: "18px 28px", borderBottom: "1px solid #E5E7EB" }}>
                     <div>
-                      <h2 id="call-title" style={{ margin: "0", fontSize: "18px", fontWeight: "700", color: "#111827" }}>Credit call – Felix Okoth Ochieng</h2>
-                      <div style={{ fontSize: "12px", color: "#6B7280", marginTop: "3px" }}>Call to 254700288057 · 03:12</div>
+                      <h2 id="call-title" style={{ margin: "0", fontSize: "18px", fontWeight: "700", color: "#111827" }}>Credit call – {v.c.name}</h2>
+                      <div style={{ fontSize: "12px", color: "#6B7280", marginTop: "3px" }}>Call to {v.c.phone} · 03:12</div>
                     </div>
                     <button aria-label="Close credit call" onClick={v.closeCall} style={{ border: "none", background: "none", padding: "6px", color: "#6B7280", display: "flex", cursor: "pointer" }}>
                       <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -462,7 +462,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                           <div style={{ display: "grid", gridTemplateColumns: "140px 1fr", gap: "10px", padding: "5px 0", fontSize: "12px", alignItems: "center" }}>
                             <dt style={{ color: "#6B7280" }}>Full name</dt>
                             <dd style={{ margin: "0", fontWeight: "700", color: "#1F2937" }}>
-                              Felix Okoth Ochieng
+                              {v.c.name}
                               <button aria-label="Copy" style={{ border: "none", background: "none", padding: "2px", color: "#6B7280", display: "inline-flex", verticalAlign: "middle", marginLeft: "4px" }}>
                                 <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                                   <rect x="9" y="9" width="11" height="11" rx="2" />
@@ -474,7 +474,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                           <div style={{ display: "grid", gridTemplateColumns: "140px 1fr", gap: "10px", padding: "5px 0", fontSize: "12px", alignItems: "center" }}>
                             <dt style={{ color: "#6B7280" }}>ID number</dt>
                             <dd style={{ margin: "0", fontWeight: "700", color: "#1F2937" }}>
-                              34174499
+                              {v.c.idNumber}
                               <button aria-label="Copy" style={{ border: "none", background: "none", padding: "2px", color: "#6B7280", display: "inline-flex", verticalAlign: "middle", marginLeft: "4px" }}>
                                 <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                                   <rect x="9" y="9" width="11" height="11" rx="2" />
@@ -486,7 +486,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                           <div style={{ display: "grid", gridTemplateColumns: "140px 1fr", gap: "10px", padding: "5px 0", fontSize: "12px", alignItems: "center" }}>
                             <dt style={{ color: "#6B7280" }}>Phone number</dt>
                             <dd style={{ margin: "0", fontWeight: "700", color: "#1F2937" }}>
-                              254700288057
+                              {v.c.phone}
                               <button aria-label="Copy" style={{ border: "none", background: "none", padding: "2px", color: "#6B7280", display: "inline-flex", verticalAlign: "middle", marginLeft: "4px" }}>
                                 <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                                   <rect x="9" y="9" width="11" height="11" rx="2" />
@@ -498,7 +498,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                           <div style={{ display: "grid", gridTemplateColumns: "140px 1fr", gap: "10px", padding: "5px 0", fontSize: "12px", alignItems: "center" }}>
                             <dt style={{ color: "#6B7280" }}>Email</dt>
                             <dd style={{ margin: "0", fontWeight: "700", color: "#1F2937" }}>
-                              felixokoth848@gmail.com
+                              {v.c.email}
                               <button aria-label="Copy" style={{ border: "none", background: "none", padding: "2px", color: "#6B7280", display: "inline-flex", verticalAlign: "middle", marginLeft: "4px" }}>
                                 <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                                   <rect x="9" y="9" width="11" height="11" rx="2" />
@@ -1216,7 +1216,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                 <section role="dialog" aria-modal="true" aria-labelledby="dec-title" style={{ width: "100%", maxWidth: "1180px", maxHeight: "calc(100vh - clamp(24px, calc(100vh - 780px), 148px) - 24px)", background: "#FFFFFF", borderRadius: "14px", boxShadow: "0 24px 48px rgba(17,24,39,.25)", display: "flex", flexDirection: "column", overflow: "hidden" }}>
                   <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", padding: "18px 28px", borderBottom: "1px solid #E5E7EB" }}>
                     <div>
-                      <h2 id="dec-title" style={{ margin: "0", fontSize: "18px", fontWeight: "700", color: "#111827" }}>Final decision – Felix Okoth Ochieng</h2>
+                      <h2 id="dec-title" style={{ margin: "0", fontSize: "18px", fontWeight: "700", color: "#111827" }}>Final decision – {v.c.name}</h2>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Read the notes on the left, then decide</div>
                     </div>
                     <button aria-label="Close" onClick={v.closeDecision} style={{ border: "none", background: "none", padding: "4px", color: "#6B7280", display: "flex", cursor: "pointer" }}>
@@ -1229,7 +1229,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                     <aside aria-labelledby="dec-notes" style={{ background: "#F9FAFB", borderRight: "1px solid #E5E7EB", padding: "20px", overflowY: "auto", display: "flex", flexDirection: "column", gap: "12px" }}>
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
                         <h3 id="dec-notes" style={{ margin: "0", fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", color: "#6B7280" }}>ALL NOTES</h3>
-                        <span style={{ fontSize: "11px", color: "#6B7280" }}>6 · oldest first</span>
+                        <span style={{ fontSize: "11px", color: "#6B7280" }}>{v.c.notes} · oldest first</span>
                       </div>
                       <ol style={{ listStyle: "none", margin: "0", padding: "0", display: "flex", flexDirection: "column", gap: "10px" }}>
                         <li style={{ background: "#FFFFFF", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 14px" }}>
@@ -1239,13 +1239,15 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                           <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "1px" }}>412_Mary · Wed 9 Dec, 10:14</div>
                           <p style={{ margin: "8px 0 0", fontSize: "13px", lineHeight: "1.5", color: "#374151" }}>Customer works at a hardware shop in Kawangware. Prefers to pay on Fridays.</p>
                         </li>
-                        <li style={{ background: "#FFFFFF", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 14px" }}>
+                        {v.c.resub && (
+<li style={{ background: "#FFFFFF", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 14px" }}>
                           <div style={{ display: "flex", justifyContent: "space-between", gap: "8px" }}>
                             <span style={{ fontSize: "12px", fontWeight: "700", color: "#111827" }}>Resubmission</span>
                           </div>
                           <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "1px" }}>412_Mary · Thu 10 Dec, 16:40</div>
                           <p style={{ margin: "8px 0 0", fontSize: "13px", lineHeight: "1.5", color: "#374151" }}>Uploaded a new photo of the ID front.</p>
                         </li>
+                        )}
                         <li style={{ background: "#FFFFFF", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 14px" }}>
                           <div style={{ display: "flex", justifyContent: "space-between", gap: "8px" }}>
                             <span style={{ fontSize: "12px", fontWeight: "700", color: "#111827" }}>KYC check</span>
@@ -1403,7 +1405,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
           )}
           <section aria-labelledby="info-title" style={{ border: "1px solid #E5E7EB", borderRadius: "11px", overflow: "hidden" }}>
             <h2 id="info-title" style={{ margin: "0", padding: "16px 26px 12px", fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", color: "#6B7280" }}>CUSTOMER INFORMATION</h2>
-            <InfoTabBar tab={v.tab} setTab={v.setTab} />
+            <InfoTabBar tab={v.tab} setTab={v.setTab} resub={v.c.resub} />
             <ExtraTabBody tab={v.tab} />
             {v.tabRes && (
               <>
@@ -1455,8 +1457,8 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
               <>
                 <div style={{ padding: "20px 26px 24px", display: "flex", flexDirection: "column", gap: "4px" }}>
                   <div style={{ display: "flex", alignItems: "baseline", gap: "8px", marginTop: "4px" }}>
-                    <h3 style={{ margin: "0", fontSize: "14px", fontWeight: "700" }}>New documents</h3>
-                    <span style={{ fontSize: "12px", color: "#6B7280" }}>Resubmitted 2 Dec 2026</span>
+                    <h3 style={{ margin: "0", fontSize: "14px", fontWeight: "700" }}>{v.c.resub ? "New documents" : "Documents"}</h3>
+                    <span style={{ fontSize: "12px", color: "#6B7280" }}>{v.c.resub ? "Resubmitted 2 Dec 2026" : `Submitted ${v.c.submitted}`}</span>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "14px", padding: "10px 0", borderBottom: "1px solid #F3F4F6" }}>
                     <span role="img" aria-label="Document thumbnail" style={{ width: "104px", height: "66px", flexShrink: "0", borderRadius: "6px", background: "#E5E7EB", border: "1px solid #D1D5DB", display: "inline-flex", alignItems: "center", justifyContent: "center", color: "#9CA3AF" }}>
@@ -1526,6 +1528,8 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                       <button aria-pressed="false" style={{ height: "30px", padding: "0 12px", borderRadius: "6px", fontSize: "12px", fontWeight: "600", border: "1px solid #E5E7EB", background: "#FFFFFF", color: "#6B7280" }}>Not valid</button>
                     </div>
                   </div>
+                  {v.c.resub && (
+                  <>
                   <div style={{ display: "flex", alignItems: "baseline", gap: "8px", marginTop: "4px" }}>
                     <h3 style={{ margin: "0", fontSize: "14px", fontWeight: "700" }}>Old documents</h3>
                     <span style={{ fontSize: "12px", color: "#6B7280" }}>Submitted 9 Nov 2026 · always Not valid</span>
@@ -1598,6 +1602,8 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                       <button disabled aria-pressed="true" style={{ height: "30px", padding: "0 12px", borderRadius: "6px", fontSize: "12px", fontWeight: "700", border: "1px solid #FCA5A5", background: "#FEE2E2", color: "#B91C1C", cursor: "not-allowed" }}>Not valid</button>
                     </div>
                   </div>
+                  </>
+                  )}
                 </div>
               </>
             )}
@@ -1742,7 +1748,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                     <div style={{ display: "flex", flexDirection: "column", gap: "2px" }}>
                       <h2 id="kyc-title" style={{ margin: "0", fontSize: "20px", fontWeight: "700" }}>
                         KYC{' '}
-                        <span style={{ fontWeight: "500", color: "#6B7280", fontSize: "15px" }}>· resubmission · old and new</span>
+                        <span style={{ fontWeight: "500", color: "#6B7280", fontSize: "15px" }}>{v.c.resub ? "· resubmission · old and new" : `· submitted ${v.c.submitted}`}</span>
                       </h2>
                     </div>
                     <button onClick={v.closeKyc} style={{ height: "40px", padding: "0 16px", border: "1px solid #D1D5DB", background: "#FFFFFF", borderRadius: "8px", color: "#374151", fontSize: "14px", fontWeight: "600", display: "flex", alignItems: "center", gap: "8px" }}>
@@ -1757,7 +1763,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                       <div style={{ display: "flex", alignItems: "center", gap: "16px", flex: "1 0 auto", minHeight: "300px" }}>
                         <div style={{ flex: "1", minWidth: "0", height: "100%", position: "relative", borderRadius: "12px", background: "#F3F4F6", border: "1px solid #E5E7EB", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
                           <div style={{ flex: "1", minHeight: "0", display: "flex", alignItems: "center", justifyContent: "center", padding: "52px 16px 12px" }}>
-                            <KycImage name={v.p1Name} view={v.view1} onPan={v.pan1} />
+                            <KycImage c={v.c} name={v.p1Name} view={v.view1} onPan={v.pan1} />
                           </div>
                           <div role="toolbar" aria-label="Old ID front image controls" style={{ position: "absolute", top: "10px", right: "10px", display: "flex", gap: "5px" }}>
                             <button onClick={v.zoomIn1} aria-label="Zoom in" style={{ width: "32px", height: "32px", border: "1px solid #E5E7EB", background: "rgba(255,255,255,0.92)", borderRadius: "7px", color: "#374151", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -1800,9 +1806,9 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                             <>
                               <div style={{ padding: "0 16px 16px" }}>
                                 <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                                  <span style={{ fontSize: "13px", fontWeight: "700", letterSpacing: ".04em", color: "#374151" }}>{v.p1Up} · NEW</span>
+                                  <span style={{ fontSize: "13px", fontWeight: "700", letterSpacing: ".04em", color: "#374151" }}>{v.p1Up}{v.c.resub ? " · NEW" : ""}</span>
                                   {' '}
-                                  <span style={{ fontSize: "12px", fontWeight: "600", color: "#166534", background: "#F0FDF4", border: "1px solid #BBF7D0", borderRadius: "6px", padding: "2px 8px" }}>Resubmitted 2 Dec 2026</span>
+                                  <span style={{ fontSize: "12px", fontWeight: "600", color: "#166534", background: "#F0FDF4", border: "1px solid #BBF7D0", borderRadius: "6px", padding: "2px 8px" }}>{v.c.resub ? "Resubmitted 2 Dec 2026" : `Submitted ${v.c.submitted}`}</span>
                                   {' '}
                                   <label htmlFor="st-p1" style={{ position: "absolute", width: "1px", height: "1px", overflow: "hidden", clip: "rect(0 0 0 0)" }}>Image 1 status</label>
                                   <div style={{ position: "relative", marginLeft: "auto", width: "160px" }}>
@@ -1821,7 +1827,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                         </div>
                         <div style={{ flex: "1", minWidth: "0", height: "100%", position: "relative", borderRadius: "12px", background: "#F3F4F6", border: "1px solid #E5E7EB", display: "flex", flexDirection: "column", boxSizing: "border-box" }}>
                           <div style={{ flex: "1", minHeight: "0", display: "flex", alignItems: "center", justifyContent: "center", padding: "52px 16px 12px" }}>
-                            <KycImage name={v.p2Name} view={v.view2} onPan={v.pan2} />
+                            <KycImage c={v.c} name={v.p2Name} view={v.view2} onPan={v.pan2} />
                           </div>
                           <div role="toolbar" aria-label="ID front image controls" style={{ position: "absolute", top: "10px", right: "10px", display: "flex", gap: "5px" }}>
                             <button onClick={v.zoomIn2} aria-label="Zoom in" style={{ width: "32px", height: "32px", border: "1px solid #E5E7EB", background: "rgba(255,255,255,0.92)", borderRadius: "7px", color: "#374151", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -1864,9 +1870,9 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                             <>
                               <div style={{ padding: "0 16px 16px" }}>
                                 <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                                  <span style={{ fontSize: "13px", fontWeight: "700", letterSpacing: ".04em", color: "#374151" }}>{v.p2Up} · NEW</span>
+                                  <span style={{ fontSize: "13px", fontWeight: "700", letterSpacing: ".04em", color: "#374151" }}>{v.p2Up}{v.c.resub ? " · NEW" : ""}</span>
                                   {' '}
-                                  <span style={{ fontSize: "12px", fontWeight: "600", color: "#166534", background: "#F0FDF4", border: "1px solid #BBF7D0", borderRadius: "6px", padding: "2px 8px" }}>Resubmitted 2 Dec 2026</span>
+                                  <span style={{ fontSize: "12px", fontWeight: "600", color: "#166534", background: "#F0FDF4", border: "1px solid #BBF7D0", borderRadius: "6px", padding: "2px 8px" }}>{v.c.resub ? "Resubmitted 2 Dec 2026" : `Submitted ${v.c.submitted}`}</span>
                                   {' '}
                                   <label htmlFor="st-p2" style={{ position: "absolute", width: "1px", height: "1px", overflow: "hidden", clip: "rect(0 0 0 0)" }}>Image 2 status</label>
                                   <div style={{ position: "relative", marginLeft: "auto", width: "160px" }}>
@@ -1890,6 +1896,8 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                             <path d="M15 6l-6 6 6 6" />
                           </svg>
                         </button>
+                        {v.c.resub && (
+                        <>
                         <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
                           <span style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", color: "#991B1B" }}>OLD · 9 NOV · NOT VALID</span>
                           <div style={{ display: "flex", gap: "8px" }}>
@@ -1932,8 +1940,10 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                           </div>
                         </div>
                         <span aria-hidden="true" style={{ width: "1px", alignSelf: "stretch", background: "#E5E7EB", margin: "0 4px" }} />
+                        </>
+                        )}
                         <div style={{ display: "flex", flexDirection: "column", gap: "6px" }}>
-                          <span style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", color: "#15803D" }}>NEW · 2 DEC</span>
+                          <span style={{ fontSize: "11px", fontWeight: "700", letterSpacing: ".06em", color: "#15803D" }}>{v.c.resub ? "NEW · 2 DEC" : `DOCUMENTS · ${v.c.submitted.toUpperCase()}`}</span>
                           <div style={{ display: "flex", gap: "8px" }}>
                             <button aria-label="Select new ID front to compare" aria-pressed={v.tp_n0} onClick={v.pick_n0} style={css(v.tb_n0)}>
                               <span aria-label="Valid" style={{ position: "absolute", top: "-6px", right: "-6px", width: "18px", height: "18px", borderRadius: "9px", background: "#15803D", border: "2px solid #FFFFFF", color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -1989,11 +1999,11 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                       <dl style={{ margin: "0", display: "flex", flexDirection: "column", fontSize: "13px" }}>
                         <div style={{ display: "flex", flexDirection: "column", gap: "2px", padding: "8px 0", borderBottom: "1px solid #E5E7EB" }}>
                           <dt style={{ color: "#6B7280", fontSize: "12px" }}>Full name</dt>
-                          <dd style={{ margin: "0", fontWeight: "700" }}>FELIX OKOTH OCHIENG</dd>
+                          <dd style={{ margin: "0", fontWeight: "700" }}>{v.c.name.toUpperCase()}</dd>
                         </div>
                         <div style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid #E5E7EB" }}>
                           <dt style={{ color: "#6B7280" }}>ID number</dt>
-                          <dd style={{ margin: "0", fontWeight: "700" }}>34174499</dd>
+                          <dd style={{ margin: "0", fontWeight: "700" }}>{v.c.idNumber}</dd>
                         </div>
                         <div style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid #E5E7EB" }}>
                           <dt style={{ color: "#6B7280" }}>ID type</dt>
@@ -2023,7 +2033,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                     </aside>
                   </div>
                   <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", padding: "14px 24px", borderTop: "1px solid #E5E7EB" }}>
-                    <span style={{ fontSize: "12px", color: "#6B7280" }}>Old documents are always Not valid. Set the status of each new document.</span>
+                    <span style={{ fontSize: "12px", color: "#6B7280" }}>{v.c.resub ? "Old documents are always Not valid. Set the status of each new document." : "Set the status of each document."}</span>
                     <button onClick={v.confirmKyc} style={{ height: "40px", padding: "0 18px", border: "none", background: "#4F46E5", borderRadius: "8px", fontSize: "13px", fontWeight: "700", color: "#FFFFFF", cursor: "pointer" }}>KYC checked</button>
                   </div>
                 </div>
@@ -2037,7 +2047,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                   <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", padding: "16px 24px", borderBottom: "1px solid #E5E7EB" }}>
                     <div>
                       <h2 id="cs-title" style={{ margin: "0", fontSize: "18px", fontWeight: "700", color: "#111827" }}>Complete scoring</h2>
-                      <div style={{ fontSize: "12px", color: "#6B7280", marginTop: "2px" }}>Felix Okoth Ochieng · Resubmission</div>
+                      <div style={{ fontSize: "12px", color: "#6B7280", marginTop: "2px" }}>{v.c.name}{v.c.resub ? " · Resubmission" : ""}</div>
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                       <button aria-label="Refresh" style={{ border: "none", background: "none", padding: "6px", color: "#6B7280", display: "flex", cursor: "pointer" }}>
@@ -2544,10 +2554,10 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                     )}
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "12px", background: "#F9FAFB", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 16px" }}>
                       <div>
-                        <div style={{ fontSize: "15px", fontWeight: "700", color: "#111827" }}>Felix Okoth Ochieng</div>
-                        <div style={{ fontSize: "13px", color: "#6B7280", marginTop: "2px" }}>ID 34174499 · Samsung Galaxy S24 Ultra 256GB · MoStandard 25 · KES 970 / week</div>
+                        <div style={{ fontSize: "15px", fontWeight: "700", color: "#111827" }}>{v.c.name}</div>
+                        <div style={{ fontSize: "13px", color: "#6B7280", marginTop: "2px" }}>ID {v.c.idNumber} · Samsung Galaxy S24 Ultra 256GB · MoStandard 25 · KES 970 / week</div>
                       </div>
-                      <span style={{ fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>FIRST LOAN</span>
+                      <span style={{ fontSize: "11px", fontWeight: "700", borderRadius: "6px", padding: "4px 8px", border: "1px solid #86EFAC", color: "#15803D", background: "#FFFFFF" }}>{v.c.buyOn}</span>
                     </div>
                     <section style={{ border: "1px solid #E5E7EB", borderRadius: "10px", padding: "14px 16px", display: "flex", flexDirection: "column", gap: "12px" }}>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
@@ -2610,18 +2620,18 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                           <tbody>
                             <tr>
                               <td style={{ padding: "8px 12px", fontSize: "13px", color: "#4B5563", borderBottom: "1px solid #F3F4F6" }}>Name</td>
-                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6" }}>Felix Okoth Ochieng</td>
-                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6" }}>Felix Okoth Ochieng</td>
+                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6" }}>{v.c.name}</td>
+                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6" }}>{v.c.name}</td>
                             </tr>
                             <tr>
                               <td style={{ padding: "8px 12px", fontSize: "13px", color: "#4B5563", borderBottom: "1px solid #F3F4F6" }}>Phone</td>
-                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>254712604318</td>
-                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>254712604318</td>
+                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>{v.c.phone}</td>
+                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "1px solid #F3F4F6", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>{v.c.phone}</td>
                             </tr>
                             <tr>
                               <td style={{ padding: "8px 12px", fontSize: "13px", color: "#4B5563", borderBottom: "none" }}>ID number</td>
-                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "none", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>34174499</td>
-                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "none", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>34174499</td>
+                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "none", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>{v.c.idNumber}</td>
+                              <td style={{ padding: "8px 12px", fontSize: "13px", color: "#111827", borderBottom: "none", fontFamily: "ui-monospace, Menlo, Consolas, monospace" }}>{v.c.idNumber}</td>
                             </tr>
                           </tbody>
                         </table>
@@ -2682,7 +2692,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                       <div style={{ display: "flex", gap: "14px", flexWrap: "wrap" }}>
                         <button onClick={v.viewDoc_front} aria-label="Open ID front large" style={{ display: "flex", flexDirection: "column", gap: "5px", width: "120px", border: "none", background: "none", padding: "0", cursor: "zoom-in", fontFamily: "inherit", textAlign: "left" }}>
                           <span style={{ position: "relative", display: "block", width: "100%", height: "76px", borderRadius: "6px", background: "#F3F4F6", border: "1px solid #E5E7EB" }}>
-<span style={{ position: "absolute", inset: "0", borderRadius: "6px", overflow: "hidden", display: "flex" }}><ActivationDoc name="ID front" /></span>
+<span style={{ position: "absolute", inset: "0", borderRadius: "6px", overflow: "hidden", display: "flex" }}><ActivationDoc c={v.c} name="ID front" /></span>
                             <span aria-label="Valid" style={{ position: "absolute", top: "-6px", right: "-6px", width: "18px", height: "18px", borderRadius: "9px", background: "#15803D", border: "2px solid #FFFFFF", color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center" }}>
                               <svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
                                 <path d="M5 12l5 5L20 7" />
@@ -2693,7 +2703,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                         </button>
                         <button onClick={v.viewDoc_back} aria-label="Open ID back large" style={{ display: "flex", flexDirection: "column", gap: "5px", width: "120px", border: "none", background: "none", padding: "0", cursor: "zoom-in", fontFamily: "inherit", textAlign: "left" }}>
                           <span style={{ position: "relative", display: "block", width: "100%", height: "76px", borderRadius: "6px", background: "#F3F4F6", border: "1px solid #E5E7EB" }}>
-<span style={{ position: "absolute", inset: "0", borderRadius: "6px", overflow: "hidden", display: "flex" }}><ActivationDoc name="ID back" /></span>
+<span style={{ position: "absolute", inset: "0", borderRadius: "6px", overflow: "hidden", display: "flex" }}><ActivationDoc c={v.c} name="ID back" /></span>
                             <span aria-label="Valid" style={{ position: "absolute", top: "-6px", right: "-6px", width: "18px", height: "18px", borderRadius: "9px", background: "#15803D", border: "2px solid #FFFFFF", color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center" }}>
                               <svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
                                 <path d="M5 12l5 5L20 7" />
@@ -2808,7 +2818,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                       </svg>
                     </button>
                   </div>
-                  <div style={{ flex: "1", margin: "16px", borderRadius: "8px", background: "#F3F4F6", display: "flex", alignItems: "center", justifyContent: "center", minHeight: "0" }}><div style={{ width: "min(100%, 860px)" }}><ActivationDoc name={v.docName} /></div></div>
+                  <div style={{ flex: "1", margin: "16px", borderRadius: "8px", background: "#F3F4F6", display: "flex", alignItems: "center", justifyContent: "center", minHeight: "0" }}><div style={{ width: "min(100%, 860px)" }}><ActivationDoc c={v.c} name={v.docName} /></div></div>
                 </div>
               </div>
             </>
@@ -2820,7 +2830,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "20px 24px", background: "#FFFFFF", borderBottom: "1px solid #E5E7EB" }}>
                   <div>
                     <h2 id="notes-t" style={{ margin: "0", fontSize: "18px", fontWeight: "700", color: "#111827" }}>Notes</h2>
-                    <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>Felix Okoth Ochieng · 6 notes, oldest first</div>
+                    <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "3px" }}>{v.c.name} · {v.c.notes} notes, oldest first</div>
                   </div>
                   <button aria-label="Close notes" onClick={v.closeNotes} style={{ border: "none", background: "none", padding: "4px", color: "#6B7280", display: "flex", cursor: "pointer" }}>
                     <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -2837,13 +2847,15 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "1px" }}>412_Mary · Wed 9 Dec, 10:14</div>
                       <p style={{ margin: "8px 0 0", fontSize: "13px", lineHeight: "1.5", color: "#374151" }}>Customer works at a hardware shop in Kawangware. Prefers to pay on Fridays.</p>
                     </li>
-                    <li style={{ background: "#FFFFFF", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 14px" }}>
+                    {v.c.resub && (
+<li style={{ background: "#FFFFFF", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 14px" }}>
                       <div style={{ display: "flex", justifyContent: "space-between", gap: "8px" }}>
                         <span style={{ fontSize: "12px", fontWeight: "700", color: "#111827" }}>Resubmission</span>
                       </div>
                       <div style={{ fontSize: "11px", color: "#6B7280", marginTop: "1px" }}>412_Mary · Thu 10 Dec, 16:40</div>
                       <p style={{ margin: "8px 0 0", fontSize: "13px", lineHeight: "1.5", color: "#374151" }}>Uploaded a new photo of the ID front.</p>
                     </li>
+                    )}
                     <li style={{ background: "#FFFFFF", border: "1px solid #E5E7EB", borderRadius: "10px", padding: "12px 14px" }}>
                       <div style={{ display: "flex", justifyContent: "space-between", gap: "8px" }}>
                         <span style={{ fontSize: "12px", fontWeight: "700", color: "#111827" }}>KYC check</span>
@@ -2904,7 +2916,7 @@ export function CustomerView({ v }: { v: Record<string, any> }) {
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", padding: "20px 24px", borderBottom: "1px solid #E5E7EB" }}>
                   <div>
                     <h2 id="pp-t" style={{ margin: "0", fontSize: "18px", fontWeight: "700", color: "#111827" }}>Products and plans</h2>
-                    <div style={{ fontSize: "12px", color: "#6B7280", marginTop: "3px" }}>Felix Okoth Ochieng · plans per device this customer is eligible for</div>
+                    <div style={{ fontSize: "12px", color: "#6B7280", marginTop: "3px" }}>{v.c.name} · plans per device this customer is eligible for</div>
                   </div>
                   <button aria-label="Close" onClick={v.closePP} style={{ border: "none", background: "none", padding: "4px", color: "#6B7280", display: "flex", cursor: "pointer" }}>
                     <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">

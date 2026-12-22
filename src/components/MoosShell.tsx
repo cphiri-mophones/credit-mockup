@@ -5,8 +5,6 @@ import {
   Banknote,
   BadgeDollarSign,
   Bell,
-  Calculator,
-  CheckCircle,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
@@ -24,7 +22,6 @@ import {
   ListChecks,
   Map as MapIcon,
   Package,
-  Phone,
   PhoneCall,
   PhoneOutgoing,
   RotateCcw,
@@ -79,23 +76,16 @@ interface SubNavItem {
   // Routes that highlight this item; the first is where it links.
   routes?: Route[];
   isNew?: boolean;
-  previous?: boolean;
-  removed?: boolean;
 }
 
-// Credit sub-nav as it would look after the change: Decision and Activation
-// replace Scoring, Calling and Decisioning (shown struck through when "show
-// changes" is on). The earlier "Credit work" mockup stays reachable.
+// Credit sub-nav after the change: Decision and Activation replace Scoring,
+// Calling and Decisioning.
 const CREDIT_SUBNAV: SubNavItem[] = [
   { label: 'Dashboard', icon: LayoutDashboard },
   { label: 'Applications', icon: FileText },
   { label: 'Pre-Screening', icon: ClipboardCheck },
   { label: 'Decision', icon: ListChecks, routes: ['decision', 'customer', 'credit-call'], isNew: true },
   { label: 'Activation', icon: Zap, routes: ['activation'], isNew: true },
-  { label: 'Credit work', icon: ListChecks, routes: ['queue', 'verify', 'offer', 'call', 'decide', 'activate', 'details', 'cash-device', 'cash-activate', 'cash-details'], previous: true },
-  { label: 'Scoring', icon: Calculator, removed: true },
-  { label: 'Calling', icon: Phone, removed: true },
-  { label: 'Decisioning', icon: CheckCircle, removed: true },
   { label: 'Risk Records', icon: ShieldAlert },
   { label: 'Exemptions', icon: ShieldOff },
   { label: 'Queue', icon: Kanban },
@@ -119,7 +109,6 @@ function readCollapsed(): boolean {
 function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolean; onToggle: () => void; showChanges: boolean }) {
   const [creditOpen, setCreditOpen] = useState(true);
   const { route } = useLocation();
-  const subNav = CREDIT_SUBNAV.filter((item) => showChanges || !item.removed);
 
   const renderDomain = (domain: Domain) => {
     const Icon = domain.icon;
@@ -159,7 +148,7 @@ function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolea
 
         {isCredit && creditOpen && (
           <div className="ml-5 space-y-0.5 border-l border-white/20 py-0.5 pl-2 pr-1">
-            {subNav.map((item) => {
+            {CREDIT_SUBNAV.map((item) => {
               const SubIcon = item.icon;
               const active = !!item.routes?.includes(route);
               return (
@@ -170,14 +159,11 @@ function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolea
                   className={`flex items-center gap-1.5 rounded-md px-2 py-0.5 text-[10px] no-underline transition-all ${
                     active
                       ? 'bg-white/15 font-medium text-white'
-                      : item.removed
-                        ? 'text-white/35 line-through'
-                        : 'text-white/60 hover:bg-white/5 hover:text-white'
+                      : 'text-white/60 hover:bg-white/5 hover:text-white'
                   }`}
                 >
                   <SubIcon className="h-2.5 w-2.5" />
                   <span className="flex-1">{item.label}</span>
-                  {showChanges && item.previous && <span className="rounded bg-white/20 px-1 text-[8px] font-bold">OLD</span>}
                   {showChanges && item.isNew && <span className="rounded bg-emerald-400/90 px-1 text-[8px] font-bold text-slate-900">NEW</span>}
                 </a>
               );
