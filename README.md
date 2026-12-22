@@ -17,7 +17,7 @@ In the Credit menu, **Decision** and **Activation** (marked NEW) replace Scoring
 
 ## V3 unified UI (Decision and Activation)
 
-The V3 screens are the "Page 2 V3" boards of the *Mo.OS scoring page – restructured header* design canvas, converted as they are: the same markup, inline styles, Manrope font, centred modals and side drawers, and the board scripts' own behaviour. Only the canvas's own sidebar is swapped for the Mo.OS shell. The worked example is Felix Okoth Ochieng, a resubmission.
+The V3 screens are the "Page 2 V3" boards of the *Mo.OS scoring page – restructured header* design canvas, converted as they are: the same markup, inline styles, Manrope font, centred modals and side drawers, and the board scripts' own behaviour. Only the canvas's own sidebar is swapped for the Mo.OS shell. The design's worked example is Felix Okoth Ochieng, a resubmission; the lists also lead to first-time applicants.
 
 | Screen | Route | Board |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ The V3 screens are the "Page 2 V3" boards of the *Mo.OS scoring page – restruc
 | Credit call | `#/credit-call` | 20261215_Credit call – full page (MoSaver offer) |
 | Activation | `#/activation` | 20261209 Activation overview_03b |
 
-Links between screens are the design's own links (a list row opens the customer page at that row's stage). **Reset mockup** restarts every V3 screen.
+Every list row opens its own applicant at that row's stage (`#/customer/<APP ref or ID number>`, data in `src/v3/design/cases.ts`). The design only draws Felix's page, a resubmission, so other applicants reuse it with their own details. First-time applications (not marked Resubmission in the list) drop everything resubmission-only: the Resubmission chip and tab, the pending KYC tags, the resubmission note, and the old documents in the KYC compare and the KYC Documents tab. The KYC check opens on ID front and selfie instead of old against new. **Reset mockup** restarts every V3 screen.
 
 How it's built (`src/v3/design/`): `*View.tsx` is each board's markup converted to TSX, `*Vals.ts` is the board's script ported unchanged, and `useDC` stands in for the canvas runtime's `this.state` / `setState`. To change a screen, edit the view or its script directly.
 
