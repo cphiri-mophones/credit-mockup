@@ -10,16 +10,14 @@ import { Offer } from './screens/Offer';
 import { Queue } from './screens/Queue';
 import { Verify } from './screens/Verify';
 import { ReviewProvider } from './state/ReviewProvider';
-import { ActivationList } from './v3/ActivationList';
-import { CreditCallPage, CustomerPage } from './v3/CustomerPage';
-import { DecisionList } from './v3/DecisionList';
+import { ActivationList, CreditCallPage, CustomerPage, DecisionList } from './v3/pages';
 import { V3Provider } from './v3/V3Provider';
 
 function Screen() {
   const { route, sub } = useLocation();
   switch (route) {
     case 'customer':
-      return <CustomerPage panel={sub} />;
+      return <CustomerPage variant={sub} />;
     case 'credit-call':
       return <CreditCallPage />;
     case 'activation':

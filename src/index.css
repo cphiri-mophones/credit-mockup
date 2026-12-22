@@ -8,3 +8,28 @@ body {
   margin: 0;
   background: #f4f5f9;
 }
+
+/* Global rules the design canvas boards set in their <helmet>, scoped to them. */
+.dc-root a { color: #4f46e5; }
+.dc-root a:hover { color: #3730a3; }
+.dc-root button { font-family: inherit; cursor: pointer; }
+.dc-root button, .dc-root select, .dc-root input, .dc-root textarea { font-family: inherit; }
+.dc-root input[type='checkbox'] { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; flex-shrink: 0; border: 1px solid #d1d5db; border-radius: 4px; background: #fff; display: inline-grid; place-content: center; }
+.dc-root input[type='checkbox']:checked { background: #eef2ff; border-color: #4f46e5; }
+.dc-root input[type='checkbox']:checked::after { content: ''; width: 4px; height: 8px; border: solid #3730a3; border-width: 0 2px 2px 0; transform: translateY(-1px) rotate(45deg); }
+.dc-root .script div[style*='grid-template-columns: 28px 1fr 340px'] { grid-template-columns: 28px minmax(0, 1fr) 300px !important; column-gap: 24px !important; }
+.dc-root .script * { box-sizing: border-box; max-width: 100%; overflow-wrap: anywhere; }
+.dc-root svg { display: inline; }
+.dc-root tbody tr { cursor: pointer; }
+.dc-root tbody tr:hover { background: #f5f7ff; }
+.dc-root .cp { position: relative; display: inline-flex; align-items: center; gap: 6px; }
+.dc-root .cp .ic { visibility: hidden; border: none; background: none; padding: 2px; color: #6b7280; display: flex; cursor: pointer; }
+.dc-root .cp .tip { display: none; position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); background: #4f46e5; color: #fff; font-size: 11px; font-weight: 600; padding: 4px 8px; border-radius: 6px; white-space: nowrap; pointer-events: none; }
+.dc-root td:hover .cp .ic { visibility: visible; }
+.dc-root td:hover .cp .v { color: #4f46e5; font-weight: 600; }
+.dc-root .cp .ic:hover + .tip, .dc-root .cp .ic:focus + .tip { display: block; }
+.dc-root .rlb { display: block; width: 100%; text-align: left; border: none; background: none; padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; }
+.dc-root .pv { border: 1px solid #e5e7eb; background: #ffffff; border-radius: 7px; padding: 5px 7px; color: #4b5563; display: inline-flex; cursor: pointer; }
+.dc-root .pv:hover { color: #4f46e5; border-color: #c7d2fe; }
+.dc-root .rl { display: block; color: inherit; text-decoration: none; }
+.dc-root .rl:hover { color: inherit; }
