@@ -13,9 +13,50 @@ npm run dev
 
 Every screen sits inside a copy of the Mo.OS shell (`src/components/MoosShell.tsx`), taken from `DoubleSidebarLayout` and `DomainSidebar` in mophones-ui: the collapsible slate sidebar with the Analytics, CRM Systems and Operations groups, Global Search (⌘K), the notification bell and the theme toggle. Only the Credit menu works; the other menu items are there for the look.
 
-In the Credit menu, **Credit work** (marked NEW) replaces Scoring, Calling and Decisioning, which are shown struck through. **Show/Hide menu changes** in the top bar switches between that and the clean final menu. The two dashed amber buttons in the top bar are mockup controls, not part of the design. The mockup is light mode only.
+In the Credit menu, **Decision** and **Activation** (marked NEW) replace Scoring, Calling and Decisioning, which are shown struck through. **Credit work** (marked OLD) is the earlier version of this mockup, kept so its comments stay reachable. **Show/Hide menu changes** in the top bar switches between that and the clean final menu. The two dashed amber buttons in the top bar are mockup controls, not part of the design. The mockup is light mode only.
 
-## What's in it
+## V3 unified UI (Decision and Activation)
+
+The V3 screens follow the "Page 2 V3" boards of the *Mo.OS scoring page – restructured header* design canvas. They live in `src/v3/` with their own state (saved under `credit-review-mockup:v3`). The worked example is Felix Okoth Ochieng, a resubmission on a Samsung Galaxy S24 Ultra 256GB. **Reset mockup** resets this state too.
+
+| Screen | Route | What it shows |
+| --- | --- | --- |
+| Decision | `#/decision` (home) | Every case from submission to decision. Assignee filter (All / Mine / Open), combinable views (Ready now, Callbacks due, Waiting, Exceptions, Closed), search that never claims, a read-only preview, claim and take-over dialogs, and editable priority rules |
+| Customer page | `#/customer` | Header, the **Actions** stepper (Check KYC → Complete scoring → Screening call → Final decision → Activation), pending KYC tags and the Customer information tabs. Each step opens its panel: `#/customer/kyc`, `/scoring`, `/call`, `/decision`, `/activation`; `/notes` opens the notes |
+| Credit call | `#/credit-call` | The call script as a full page, with the call summary beside it |
+| Activation | `#/activation` | Out for delivery and Needs activation, with All / Out for delivery / Activation tabs. An approved application joins the list; once activated it leaves |
+
+Only Felix has a working customer page: every row on both lists opens his page at the matching stage (start, call or decision). The **Mock only** panel on the customer page jumps to the design's preset stages.
+
+How the stages connect, as in the design: checking KYC on a new case opens scoring. A scoring outcome that needs a call opens the call; other outcomes end the case at scoring. Submitting the call opens the final decision, unless the status is `Not reached`. Approving moves the case to activation; **Back to call** reopens the call; other decisions close it. Completing activation creates the sale and loan in the background (about 3 seconds) and unlocks the device.
+
+### Filled in from the current Mo.OS
+
+Where the design left a value open or used a placeholder, the mockup uses what Moos / mo-core has today:
+
+- **Scoring outcomes**: the eight selectable credit statuses, with what each does next (go to call, cash offer, resubmission, close).
+- **Pending KYC tags**: the eleven selectable tags, spelled as Moos shows them.
+- **Call status**: the eleven credit call statuses. Every status except `Not reached` moves the case to the decision.
+- **Call script options**: callback times, primary use, income source, payer, delivery types (Merchant Shop, Mophones Shop, Home, Work), delivery slots, and the CXC agent ratings.
+- **M-PESA questions**: all six statement questions in builder order (the design shows five), the pass mark of 3, and the Moos tally wording.
+- **Final decision**: a Cash offer asks for one of the six cash-offer types from the decision modal. A Reject asks for one of the decline tags.
+- **Activation**: Y_LOAN / Y_CASH, IMEI / Serial, Locked / Unlocked, and OTP Submitted.
+- **Validation checks**: the Prospects section (M-PESA STATEMENT, KRA, LIVENESS, RISK, CRB) and NOK consent.
+- **Fate Guide**: the green band uses the seed default (SDI below 10%) instead of the design's 35%.
+- **Customer information tabs**: Credit Call Details is added.
+
+### Where the design differs from Mo.OS today
+
+Kept as designed, but these don't exist in Mo.OS yet:
+
+- **Final decision options**: Return for resubmission, Back to call and Drop off. Today resubmission only comes from the scoring fails.
+- **Activation stages**: `2_Delivery`, `3_Device lock` and `4_Activation`. Today activation starts at `1_Deposit & Delivery location` / `6_SELL CASH`.
+- **Scoring outcomes**: the design's "Not reached 3×" and "Replied not ready" are not selectable today, so they are left out.
+- **Pending KYC tags**: the design's "Customer ID Front/Back not provided" and "ID Scan image unclear" are replaced by the real tags.
+- **M-PESA satisfactory**: Outage period is not an option today (Yes / No / Did not ask).
+- **Decision list**: claiming, take-over, priority rules and the Waiting / Exceptions views are new; today's lists have only an assignee.
+
+## What's in it (earlier Credit work version)
 
 | Screen | Route | What it shows |
 | --- | --- | --- |

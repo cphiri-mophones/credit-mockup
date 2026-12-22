@@ -10,10 +10,22 @@ import { Offer } from './screens/Offer';
 import { Queue } from './screens/Queue';
 import { Verify } from './screens/Verify';
 import { ReviewProvider } from './state/ReviewProvider';
+import { ActivationList } from './v3/ActivationList';
+import { CreditCallPage, CustomerPage } from './v3/CustomerPage';
+import { DecisionList } from './v3/DecisionList';
+import { V3Provider } from './v3/V3Provider';
 
 function Screen() {
   const { route, sub } = useLocation();
   switch (route) {
+    case 'customer':
+      return <CustomerPage panel={sub} />;
+    case 'credit-call':
+      return <CreditCallPage />;
+    case 'activation':
+      return <ActivationList />;
+    case 'queue':
+      return <Queue />;
     case 'details':
       return <Details tab={sub} />;
     case 'verify':
@@ -35,7 +47,7 @@ function Screen() {
     case 'admin':
       return <Admin />;
     default:
-      return <Queue />;
+      return <DecisionList />;
   }
 }
 
@@ -43,8 +55,10 @@ export default function App() {
   const { route } = useLocation();
   return (
     <ReviewProvider>
-      <Screen />
-      {route !== 'admin' && <Feedback />}
+      <V3Provider>
+        <Screen />
+        {route !== 'admin' && <Feedback />}
+      </V3Provider>
     </ReviewProvider>
   );
 }
