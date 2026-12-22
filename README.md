@@ -13,7 +13,7 @@ npm run dev
 
 Every screen sits inside a copy of the Mo.OS shell (`src/components/MoosShell.tsx`), taken from `DoubleSidebarLayout` and `DomainSidebar` in mophones-ui: the collapsible slate sidebar with the Analytics, CRM Systems and Operations groups, Global Search (⌘K), the notification bell and the theme toggle. Only the Credit menu works; the other menu items are there for the look.
 
-In the Credit menu, **Decision** and **Activation** (marked NEW) replace Scoring, Calling and Decisioning, which are shown struck through. **Credit work** (marked OLD) is the earlier version of this mockup, kept so its comments stay reachable. **Show/Hide menu changes** in the top bar switches between that and the clean final menu. The two dashed amber buttons in the top bar are mockup controls, not part of the design. The mockup is light mode only.
+In the Credit menu, **Decision** and **Activation** (marked NEW) replace Scoring, Calling and Decisioning. The earlier Credit work version of this mockup is no longer in the menu; its screens are still at `#/queue`. **Show/Hide menu changes** in the top bar shows or hides the NEW markers. The two dashed amber buttons in the top bar are mockup controls, not part of the design. The mockup is light mode only.
 
 ## V3 unified UI (Decision and Activation)
 
