@@ -43,6 +43,7 @@ export interface IdHolder {
   name: string;
   idNumber: string;
   dob: string;
+  phone?: string;
 }
 
 const defaultHolder: IdHolder = { name: application.customer.name, idNumber: application.customer.idNumber, dob: '25.02.1997' };
@@ -73,10 +74,10 @@ function IdFrontArt({ holder }: { holder: IdHolder }) {
   );
 }
 
-function IdFront() {
+function IdFront({ holder = defaultHolder }: { holder?: IdHolder }) {
   return (
     <svg viewBox="0 0 860 540" role="img" aria-label="Sample ID card, front">
-      <IdFrontArt holder={defaultHolder} />
+      <IdFrontArt holder={holder} />
     </svg>
   );
 }
@@ -115,10 +116,10 @@ function IdBackArt({ holder }: { holder: IdHolder }) {
   );
 }
 
-function IdBack() {
+function IdBack({ holder = defaultHolder }: { holder?: IdHolder }) {
   return (
     <svg viewBox="0 0 860 540" role="img" aria-label="Sample ID card, back">
-      <IdBackArt holder={defaultHolder} />
+      <IdBackArt holder={holder} />
     </svg>
   );
 }
@@ -140,8 +141,9 @@ function Selfie() {
   );
 }
 
-function Statement() {
-  const { customer } = application;
+function Statement({ holder }: { holder?: IdHolder }) {
+  const name = holder?.name ?? application.customer.name;
+  const phone = holder?.phone ?? application.customer.phone;
   const rows = [
     ['01 Nov', 'Customer transfer', '-1,200.00'],
     ['01 Nov', 'Airtime purchase', '-100.00'],
@@ -162,13 +164,13 @@ function Statement() {
         Customer
       </text>
       <text x="90" y="154" fontSize="22" fontWeight="700" fill={ink}>
-        {customer.name}
+        {name}
       </text>
       <text x="470" y="128" fontSize="18" fill={muted}>
         Mobile number
       </text>
       <text x="470" y="154" fontSize="22" fontWeight="700" fill={ink}>
-        {customer.phone}
+        {phone}
       </text>
       <rect x="90" y="182" width="680" height="34" fill="#f1f5f9" />
       {['Date', 'Details', 'Amount (KES)'].map((h, i) => (
@@ -214,7 +216,7 @@ function NextOfKin() {
   );
 }
 
-const images: Record<DocId, () => ReactNode> = {
+const images: Record<DocId, (props: { holder?: IdHolder }) => ReactNode> = {
   front: IdFront,
   back: IdBack,
   selfie: Selfie,
@@ -223,7 +225,7 @@ const images: Record<DocId, () => ReactNode> = {
 };
 
 // `thumb` fills a small square by cropping; `full` shows the whole document.
-export function DocumentImage({ id, variant }: { id: DocId; variant: 'thumb' | 'full' }) {
+export function DocumentImage({ id, variant, holder }: { id: DocId; variant: 'thumb' | 'full'; holder?: IdHolder }) {
   const Image = images[id];
   return (
     <div
@@ -233,7 +235,7 @@ export function DocumentImage({ id, variant }: { id: DocId; variant: 'thumb' | '
           : 'w-full overflow-hidden rounded-lg border border-gray-200 bg-white [&>svg]:h-auto [&>svg]:w-full'
       }
     >
-      <Image />
+      <Image holder={holder} />
     </div>
   );
 }

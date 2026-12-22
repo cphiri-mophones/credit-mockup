@@ -37,10 +37,12 @@ import {
   Tags,
   Users,
   Wrench,
+  Zap,
   type LucideIcon,
 } from 'lucide-react';
 import { useState, type ReactNode } from 'react';
-import { navigate } from '../navigation';
+import { navigate, useLocation, type Route } from '../navigation';
+import { useV3 } from '../v3/state';
 import { useReview } from '../state/review';
 
 interface Domain {
@@ -74,18 +76,23 @@ const OPERATIONS: Domain[] = [
 interface SubNavItem {
   label: string;
   icon: LucideIcon;
-  active?: boolean;
+  // Routes that highlight this item; the first is where it links.
+  routes?: Route[];
   isNew?: boolean;
+  previous?: boolean;
   removed?: boolean;
 }
 
-// Credit sub-nav as it would look after the change: "Credit work" replaces
-// Scoring, Calling and Decisioning (shown struck through when "show changes" is on).
+// Credit sub-nav as it would look after the change: Decision and Activation
+// replace Scoring, Calling and Decisioning (shown struck through when "show
+// changes" is on). The earlier "Credit work" mockup stays reachable.
 const CREDIT_SUBNAV: SubNavItem[] = [
   { label: 'Dashboard', icon: LayoutDashboard },
   { label: 'Applications', icon: FileText },
   { label: 'Pre-Screening', icon: ClipboardCheck },
-  { label: 'Credit work', icon: ListChecks, active: true, isNew: true },
+  { label: 'Decision', icon: ListChecks, routes: ['decision', 'customer', 'credit-call'], isNew: true },
+  { label: 'Activation', icon: Zap, routes: ['activation'], isNew: true },
+  { label: 'Credit work', icon: ListChecks, routes: ['queue', 'verify', 'offer', 'call', 'decide', 'activate', 'details', 'cash-device', 'cash-activate', 'cash-details'], previous: true },
   { label: 'Scoring', icon: Calculator, removed: true },
   { label: 'Calling', icon: Phone, removed: true },
   { label: 'Decisioning', icon: CheckCircle, removed: true },
@@ -111,6 +118,7 @@ function readCollapsed(): boolean {
 
 function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolean; onToggle: () => void; showChanges: boolean }) {
   const [creditOpen, setCreditOpen] = useState(true);
+  const { route } = useLocation();
   const subNav = CREDIT_SUBNAV.filter((item) => showChanges || !item.removed);
 
   const renderDomain = (domain: Domain) => {
@@ -124,7 +132,7 @@ function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolea
           type="button"
           title={domain.label}
           aria-label={domain.label}
-          onClick={isCredit ? () => navigate('queue') : undefined}
+          onClick={isCredit ? () => navigate('decision') : undefined}
           className={`flex h-8 w-8 items-center justify-center rounded-md transition-all ${
             isCredit ? 'bg-white text-slate-900' : 'text-white/70 hover:bg-white/10 hover:text-white'
           }`}
@@ -153,13 +161,14 @@ function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolea
           <div className="ml-5 space-y-0.5 border-l border-white/20 py-0.5 pl-2 pr-1">
             {subNav.map((item) => {
               const SubIcon = item.icon;
+              const active = !!item.routes?.includes(route);
               return (
                 <a
                   key={item.label}
-                  href={item.active ? '#/queue' : undefined}
-                  aria-current={item.active ? 'page' : undefined}
+                  href={item.routes ? `#/${item.routes[0]}` : undefined}
+                  aria-current={active ? 'page' : undefined}
                   className={`flex items-center gap-1.5 rounded-md px-2 py-0.5 text-[10px] no-underline transition-all ${
-                    item.active
+                    active
                       ? 'bg-white/15 font-medium text-white'
                       : item.removed
                         ? 'text-white/35 line-through'
@@ -168,6 +177,7 @@ function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolea
                 >
                   <SubIcon className="h-2.5 w-2.5" />
                   <span className="flex-1">{item.label}</span>
+                  {showChanges && item.previous && <span className="rounded bg-white/20 px-1 text-[8px] font-bold">OLD</span>}
                   {showChanges && item.isNew && <span className="rounded bg-emerald-400/90 px-1 text-[8px] font-bold text-slate-900">NEW</span>}
                 </a>
               );
@@ -240,6 +250,7 @@ function DomainSidebar({ collapsed, onToggle, showChanges }: { collapsed: boolea
 
 function TopBar({ showChanges, onToggleChanges }: { showChanges: boolean; onToggleChanges: () => void }) {
   const { reset } = useReview();
+  const { reset: resetV3 } = useV3();
   return (
     <div className="flex items-center justify-between gap-3 rounded-t-2xl border-b border-gray-100 bg-white p-4">
       <div className="flex flex-1 items-center gap-2">
@@ -247,7 +258,8 @@ function TopBar({ showChanges, onToggleChanges }: { showChanges: boolean; onTogg
           type="button"
           onClick={() => {
             reset();
-            navigate('queue');
+            resetV3();
+            navigate('decision');
           }}
           className="rounded-md border border-dashed border-amber-500 bg-amber-50 px-2.5 py-1.5 text-[11px] font-semibold text-amber-900 hover:bg-amber-100"
         >

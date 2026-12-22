@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 
-export type Route = 'queue' | 'verify' | 'offer' | 'call' | 'decide' | 'activate' | 'details' | 'cash-device' | 'cash-activate' | 'cash-details' | 'admin';
+export type Route = 'decision' | 'customer' | 'credit-call' | 'activation' | 'queue' | 'verify' | 'offer' | 'call' | 'decide' | 'activate' | 'details' | 'cash-device' | 'cash-activate' | 'cash-details' | 'admin';
 
-const ROUTES: Route[] = ['queue', 'verify', 'offer', 'call', 'decide', 'activate', 'details', 'cash-device', 'cash-activate', 'cash-details', 'admin'];
+const ROUTES: Route[] = ['decision', 'customer', 'credit-call', 'activation', 'queue', 'verify', 'offer', 'call', 'decide', 'activate', 'details', 'cash-device', 'cash-activate', 'cash-details', 'admin'];
 
 export interface Location {
   route: Route;
@@ -12,7 +12,7 @@ export interface Location {
 
 function parse(hash: string): Location {
   const [name = '', sub = ''] = hash.replace(/^#\/?/, '').split('/');
-  return { route: (ROUTES as string[]).includes(name) ? (name as Route) : 'queue', sub };
+  return { route: (ROUTES as string[]).includes(name) ? (name as Route) : 'decision', sub };
 }
 
 export function useLocation(): Location {

@@ -13,9 +13,53 @@ npm run dev
 
 Every screen sits inside a copy of the Mo.OS shell (`src/components/MoosShell.tsx`), taken from `DoubleSidebarLayout` and `DomainSidebar` in mophones-ui: the collapsible slate sidebar with the Analytics, CRM Systems and Operations groups, Global Search (⌘K), the notification bell and the theme toggle. Only the Credit menu works; the other menu items are there for the look.
 
-In the Credit menu, **Credit work** (marked NEW) replaces Scoring, Calling and Decisioning, which are shown struck through. **Show/Hide menu changes** in the top bar switches between that and the clean final menu. The two dashed amber buttons in the top bar are mockup controls, not part of the design. The mockup is light mode only.
+In the Credit menu, **Decision** and **Activation** (marked NEW) replace Scoring, Calling and Decisioning, which are shown struck through. **Credit work** (marked OLD) is the earlier version of this mockup, kept so its comments stay reachable. **Show/Hide menu changes** in the top bar switches between that and the clean final menu. The two dashed amber buttons in the top bar are mockup controls, not part of the design. The mockup is light mode only.
 
-## What's in it
+## V3 unified UI (Decision and Activation)
+
+The V3 screens are the "Page 2 V3" boards of the *Mo.OS scoring page – restructured header* design canvas, converted as they are: the same markup, inline styles, Manrope font, centred modals and side drawers, and the board scripts' own behaviour. Only the canvas's own sidebar is swapped for the Mo.OS shell. The worked example is Felix Okoth Ochieng, a resubmission.
+
+| Screen | Route | Board |
+| --- | --- | --- |
+| Decision | `#/decision` (home) | 20261209_Screening overview_03b |
+| Customer page | `#/customer` | 20261209_Screening_03b |
+| Customer page, screening call open | `#/customer/call` | 20261215_Screening_03b – callback (call open) |
+| Customer page, approved | `#/customer/act` | 20261211_Customer page – Activation_03b |
+| Customer page, activate pop-up open | `#/customer/actpop` | …Activation_03b (activate pop-up open) |
+| Credit call | `#/credit-call` | 20261215_Credit call – full page (MoSaver offer) |
+| Activation | `#/activation` | 20261209 Activation overview_03b |
+
+Links between screens are the design's own links (a list row opens the customer page at that row's stage). **Reset mockup** restarts every V3 screen.
+
+How it's built (`src/v3/design/`): `*View.tsx` is each board's markup converted to TSX, `*Vals.ts` is the board's script ported unchanged, and `useDC` stands in for the canvas runtime's `this.state` / `setState`. To change a screen, edit the view or its script directly.
+
+### Filled in where the design leaves a gap
+
+Lists and options the design spells out are kept as designed. Only these gaps are filled:
+
+- **Images**: sample ID front, ID back, selfie and M-Pesa statement (watermarked SAMPLE) instead of the striped placeholders, in the KYC compare, the activation pop-up and its enlarged view.
+- **KYC zoom**: the zoom, rotate and reset buttons work, and a zoomed image can be dragged to inspect it, as in the Moos KYC check modal.
+- **IPRS result**: Felix's values instead of `[FULL NAME]`, `[ID NUMBER]` and the other brackets.
+- **Customer information tabs**: Pre-Screening Results, CRB, Product, Raw Details, Risk Assessment and Audit Trail have content, laid out like the design's other tabs.
+- **Call script dropdowns that show one example**: when to call back and preferred time (from the Moos callback options), primary use and agent rating (the Moos lists).
+- **M-PESA questions**: every "Show possible answers" works, with sample statement answers.
+- **Call summary**: the design's customer ID, phone and email didn't match Felix; they now do, and the next of kin is fictional.
+
+### Where the design differs from Mo.OS today
+
+Kept as designed, but these don't exist in Mo.OS yet:
+
+- **Final decision options**: Return for resubmission, Back to call and Drop off. Today resubmission only comes from the scoring fails.
+- **Activation stages**: `2_Delivery`, `3_Device lock` and `4_Activation`. Today activation starts at `1_Deposit & Delivery location` / `6_SELL CASH`.
+- **Scoring outcomes**: "Not reached 3×" and "Replied not ready" aren't selectable today.
+- **Pending KYC tags**: the design's list differs from the eleven Moos tags (for example "Customer ID Front/Back not provided" and "ID Scan image unclear").
+- **Call statuses**: the design's six statuses differ from the eleven in Moos.
+- **M-PESA**: the design shows five questions (Moos has six), and "Outage period" isn't an answer today.
+- **Fate Guide**: the design's green band is below 35% SDI; the Moos seed default is 10%.
+- **Decision list**: claiming, take-over, priority rules and the Waiting / Exceptions views are new; today's lists have only an assignee.
+- **Font**: the design uses Manrope; Mo.OS uses Montserrat.
+
+## What's in it (earlier Credit work version)
 
 | Screen | Route | What it shows |
 | --- | --- | --- |
